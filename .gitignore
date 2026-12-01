@@ -1,0 +1,67 @@
+# Local secrets (keep the sanitized template)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Runtime records, databases, and backups
+/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.bak
+*.backup
+*.sql
+
+# Dependencies and Python caches
+venv/
+.venv/
+env/
+ENV/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+
+# Logs, temporary files, coverage, and build outputs
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+build/
+dist/
+.next/
+out/
+coverage/
+htmlcov/
+.coverage*
+
+# Local tooling and diagnostics
+/scratch/
+.idea/
+.vscode/
+.agents/
+.codex/
+.DS_Store
+Thumbs.db
+
+# Local presentation and publication archives
+/Secure_Messaging_Project.pptx
+*-GitHub.zip

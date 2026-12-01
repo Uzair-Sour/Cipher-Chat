@@ -1,0 +1,12 @@
+Recommended GitHub repository name: cipherchat
+
+Professional repository description:
+CipherChat is an educational real-time messaging platform built with FastAPI, WebSockets, and browser cryptography, featuring account approval, role-based administration, encrypted message relay, and security monitoring.
+
+Relevant GitHub topics:
+secure-messaging, fastapi, python, javascript, websockets, web-crypto, aes-gcm, ecdh, sqlite, sqlalchemy, jwt, rbac, cybersecurity, educational-project
+
+Recommended repository visibility: Public for the verified sanitized source package; the application is an educational demo, not production-hardened. Keep runtime data and credentials private.
+
+Suggested initial commit message:
+Initial commit: add CipherChat secure messaging demo and documentation
